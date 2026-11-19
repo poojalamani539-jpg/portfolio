@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="pBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0c0a1a" />
+      <stop offset="100%" stop-color="#06060c" />
+    </linearGradient>
+    <linearGradient id="pAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="cardGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c3aed" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="600" height="360" rx="16" fill="url(#pBg)" />
+
+  <!-- Background Decorative Grid Dots -->
+  <g fill="#24213d" opacity="0.4">
+    <circle cx="50" cy="50" r="1.5"/><circle cx="90" cy="50" r="1.5"/><circle cx="130" cy="50" r="1.5"/><circle cx="170" cy="50" r="1.5"/>
+    <circle cx="50" cy="90" r="1.5"/><circle cx="90" cy="90" r="1.5"/><circle cx="130" cy="90" r="1.5"/><circle cx="170" cy="90" r="1.5"/>
+    <circle cx="450" cy="270" r="1.5"/><circle cx="490" cy="270" r="1.5"/><circle cx="530" cy="270" r="1.5"/>
+    <circle cx="450" cy="310" r="1.5"/><circle cx="490" cy="310" r="1.5"/><circle cx="530" cy="310" r="1.5"/>
+  </g>
+
+  <!-- Ambient Glow -->
+  <circle cx="480" cy="100" r="120" fill="#a855f7" opacity="0.15" filter="blur(40px)" />
+  <circle cx="140" cy="260" r="100" fill="#38bdf8" opacity="0.12" filter="blur(40px)" />
+
+  <!-- Browser Window Mockup Frame -->
+  <rect x="40" y="35" width="520" height="290" rx="12" fill="#11111a" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+  
+  <!-- Browser Header Bar -->
+  <path d="M40 47 A 12 12 0 0 1 52 35 L 548 35 A 12 12 0 0 1 560 47 L 560 70 L 40 70 Z" fill="#181824" />
+  <line x1="40" y1="70" x2="560" y2="70" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+
+  <!-- Window Dots -->
+  <circle cx="62" cy="52" r="5" fill="#ef4444" opacity="0.8" />
+  <circle cx="78" cy="52" r="5" fill="#f59e0b" opacity="0.8" />
+  <circle cx="94" cy="52" r="5" fill="#10b981" opacity="0.8" />
+
+  <!-- URL Bar -->
+  <rect x="130" y="44" width="300" height="18" rx="6" fill="#0d0d14" stroke="rgba(255,255,255,0.05)" />
+  <text x="145" y="57" font-family="'JetBrains Mono', monospace" font-size="9" fill="#64748b">https://developer-portfolio.dev</text>
+
+  <!-- Inner Website Preview -->
+  <!-- Navbar inside mockup -->
+  <rect x="65" y="85" width="470" height="25" rx="6" fill="rgba(255,255,255,0.03)" />
+  <text x="80" y="101" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#a855f7">&lt;Dev/&gt;</text>
+  <rect x="360" y="93" width="35" height="8" rx="3" fill="#64748b" opacity="0.6" />
+  <rect x="405" y="93" width="35" height="8" rx="3" fill="#64748b" opacity="0.6" />
+  <rect x="450" y="93" width="35" height="8" rx="3" fill="#64748b" opacity="0.6" />
+  <rect x="495" y="91" width="30" height="12" rx="4" fill="url(#pAccent)" />
+
+  <!-- Hero inside Mockup -->
+  <!-- Left Side: Hero Intro -->
+  <rect x="70" y="125" width="90" height="12" rx="4" fill="rgba(168,85,247,0.2)" stroke="#a855f7" stroke-width="0.8" />
+  <text x="75" y="134" font-family="'JetBrains Mono', monospace" font-size="8" fill="#c084fc">Hello, I'm Alex</text>
+
+  <text x="70" y="160" font-family="system-ui, sans-serif" font-size="17" font-weight="800" fill="#f8fafc">Crafting Digital</text>
+  <text x="70" y="182" font-family="system-ui, sans-serif" font-size="17" font-weight="800" fill="url(#pAccent)">Experiences</text>
+
+  <rect x="70" y="196" width="170" height="6" rx="2" fill="#475569" opacity="0.6" />
+  <rect x="70" y="206" width="130" height="6" rx="2" fill="#475569" opacity="0.4" />
+
+  <!-- Action Buttons -->
+  <rect x="70" y="224" width="70" height="20" rx="6" fill="url(#pAccent)" />
+  <text x="82" y="238" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#ffffff">View Work</text>
+
+  <rect x="148" y="224" width="70" height="20" rx="6" fill="#1e1e2d" stroke="rgba(255,255,255,0.1)" />
+  <text x="163" y="238" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#94a3b8">Resume</text>
+
+  <!-- Right Side: Code Card / Floating Glass Box -->
+  <rect x="290" y="125" width="240" height="170" rx="10" fill="#0b0b14" stroke="rgba(168,85,247,0.3)" stroke-width="1.2" />
+  <rect x="290" y="125" width="240" height="24" rx="10" fill="#151522" />
+  <circle cx="304" cy="137" r="3.5" fill="#ef4444" />
+  <circle cx="315" cy="137" r="3.5" fill="#f59e0b" />
+  <circle cx="326" cy="137" r="3.5" fill="#10b981" />
+  <text x="345" y="141" font-family="'JetBrains Mono', monospace" font-size="8" fill="#94a3b8">portfolio.js</text>
+
+  <text x="305" y="166" font-family="'JetBrains Mono', monospace" font-size="9" fill="#a855f7">const</text>
+  <text x="338" y="166" font-family="'JetBrains Mono', monospace" font-size="9" fill="#38bdf8">developer</text>
+  <text x="395" y="166" font-family="'JetBrains Mono', monospace" font-size="9" fill="#f8fafc">= {</text>
+
+  <text x="315" y="184" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#94a3b8">name:</text>
+  <text x="350" y="184" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#34d399">'Fresher Developer',</text>
+
+  <text x="315" y="200" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#94a3b8">focus:</text>
+  <text x="350" y="200" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#34d399">'Modern Web &amp; Apps',</text>
+
+  <text x="315" y="216" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#94a3b8">passionate:</text>
+  <text x="382" y="216" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#fbbf24">true,</text>
+
+  <text x="315" y="232" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#94a3b8">skills:</text>
+  <text x="356" y="232" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#f8fafc">['HTML', 'CSS', 'JS']</text>
+
+  <text x="305" y="250" font-family="'JetBrains Mono', monospace" font-size="9" fill="#f8fafc">};</text>
+
+  <rect x="305" y="265" width="210" height="20" rx="5" fill="url(#cardGlow)" stroke="#38bdf8" stroke-width="0.8" />
+  <text x="325" y="278" font-family="'JetBrains Mono', monospace" font-size="8.5" fill="#38bdf8">⚡ Performance: 100/100</text>
+</svg>

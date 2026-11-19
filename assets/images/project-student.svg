@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="smsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1d" />
+      <stop offset="100%" stop-color="#050811" />
+    </linearGradient>
+    <linearGradient id="smsAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+    <linearGradient id="purpleGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="600" height="360" rx="16" fill="url(#smsBg)" />
+
+  <!-- Ambient Glow -->
+  <circle cx="120" cy="100" r="130" fill="#6366f1" opacity="0.15" filter="blur(40px)" />
+  <circle cx="480" cy="260" r="120" fill="#38bdf8" opacity="0.12" filter="blur(40px)" />
+
+  <!-- App Window Container -->
+  <rect x="40" y="35" width="520" height="290" rx="12" fill="#0f172a" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+
+  <!-- Top Navigation Header -->
+  <path d="M40 47 A 12 12 0 0 1 52 35 L 548 35 A 12 12 0 0 1 560 47 L 560 70 L 40 70 Z" fill="#1e293b" />
+  <circle cx="62" cy="52" r="5" fill="#ef4444" opacity="0.8" />
+  <circle cx="78" cy="52" r="5" fill="#f59e0b" opacity="0.8" />
+  <circle cx="94" cy="52" r="5" fill="#10b981" opacity="0.8" />
+  <text x="120" y="56" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#f8fafc">EduManage | Student Portal</text>
+  <rect x="470" y="44" width="70" height="18" rx="4" fill="url(#smsAccent)" />
+  <text x="480" y="57" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#ffffff">+ Add Student</text>
+
+  <!-- Sidebar -->
+  <rect x="40" y="70" width="110" height="255" fill="#131d31" />
+  <line x1="150" y1="70" x2="150" y2="325" stroke="rgba(255,255,255,0.06)" />
+
+  <!-- Sidebar Menu Items -->
+  <rect x="52" y="85" width="86" height="22" rx="5" fill="rgba(99,102,241,0.2)" stroke="#6366f1" stroke-width="0.8" />
+  <text x="64" y="99" font-family="system-ui, sans-serif" font-size="9" font-weight="600" fill="#a5b4fc">📊 Dashboard</text>
+
+  <text x="64" y="125" font-family="system-ui, sans-serif" font-size="9" fill="#94a3b8">👥 Students</text>
+  <text x="64" y="150" font-family="system-ui, sans-serif" font-size="9" fill="#94a3b8">📅 Attendance</text>
+  <text x="64" y="175" font-family="system-ui, sans-serif" font-size="9" fill="#94a3b8">📝 Grades</text>
+  <text x="64" y="200" font-family="system-ui, sans-serif" font-size="9" fill="#94a3b8">⚙️ Settings</text>
+
+  <!-- Main Content Area: Metric Cards -->
+  <!-- Card 1 -->
+  <rect x="165" y="85" width="115" height="50" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.06)" />
+  <text x="175" y="102" font-family="system-ui, sans-serif" font-size="8.5" fill="#94a3b8">Total Enrolled</text>
+  <text x="175" y="124" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#f8fafc">1,248</text>
+  <text x="245" y="124" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#10b981">+12%</text>
+
+  <!-- Card 2 -->
+  <rect x="290" y="85" width="115" height="50" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.06)" />
+  <text x="300" y="102" font-family="system-ui, sans-serif" font-size="8.5" fill="#94a3b8">Avg. Attendance</text>
+  <text x="300" y="124" font-family="system-ui, sans-serif" font-size="16" font-weight="800" fill="#f8fafc">94.2%</text>
+  <text x="375" y="124" font-family="system-ui, sans-serif" font-size="8" font-weight="700" fill="#38bdf8">High</text>
+
+  <!-- Card 3 -->
+  <rect x="415" y="85" width="130" height="50" rx="8" fill="#1e293b" stroke="rgba(255,255,255,0.06)" />
+  <text x="425" y="102" font-family="system-ui, sans-serif" font-size="8.5" fill="#94a3b8">Top Performing</text>
+  <text x="425" y="124" font-family="system-ui, sans-serif" font-size="15" font-weight="800" fill="#c084fc">CSE Branch</text>
+
+  <!-- Data Table -->
+  <rect x="165" y="145" width="380" height="165" rx="8" fill="#111827" stroke="rgba(255,255,255,0.05)" />
+  <rect x="165" y="145" width="380" height="25" rx="8" fill="#1e293b" />
+  
+  <!-- Table Headers -->
+  <text x="180" y="161" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#94a3b8">ID</text>
+  <text x="220" y="161" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#94a3b8">NAME</text>
+  <text x="330" y="161" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#94a3b8">BRANCH</text>
+  <text x="420" y="161" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#94a3b8">GPA</text>
+  <text x="480" y="161" font-family="system-ui, sans-serif" font-size="8.5" font-weight="700" fill="#94a3b8">STATUS</text>
+
+  <!-- Table Row 1 -->
+  <line x1="165" y1="195" x2="545" y2="195" stroke="rgba(255,255,255,0.04)" />
+  <text x="180" y="186" font-family="'JetBrains Mono', monospace" font-size="8" fill="#64748b">#101</text>
+  <text x="220" y="186" font-family="system-ui, sans-serif" font-size="8.5" font-weight="600" fill="#f8fafc">Ananya Sharma</text>
+  <text x="330" y="186" font-family="system-ui, sans-serif" font-size="8.5" fill="#94a3b8">Comp Science</text>
+  <text x="420" y="186" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="700" fill="#34d399">9.6</text>
+  <rect x="480" y="176" width="46" height="14" rx="7" fill="rgba(16,185,129,0.15)" />
+  <text x="491" y="187" font-family="system-ui, sans-serif" font-size="7.5" font-weight="700" fill="#10b981">Active</text>
+
+  <!-- Table Row 2 -->
+  <line x1="165" y1="225" x2="545" y2="225" stroke="rgba(255,255,255,0.04)" />
+  <text x="180" y="216" font-family="'JetBrains Mono', monospace" font-size="8" fill="#64748b">#102</text>
+  <text x="220" y="216" font-family="system-ui, sans-serif" font-size="8.5" font-weight="600" fill="#f8fafc">Rahul Verma</text>
+  <text x="330" y="216" font-family="system-ui, sans-serif" font-size="8.5" fill="#94a3b8">Information Tech</text>
+  <text x="420" y="216" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="700" fill="#38bdf8">9.1</text>
+  <rect x="480" y="206" width="46" height="14" rx="7" fill="rgba(16,185,129,0.15)" />
+  <text x="491" y="217" font-family="system-ui, sans-serif" font-size="7.5" font-weight="700" fill="#10b981">Active</text>
+
+  <!-- Table Row 3 -->
+  <line x1="165" y1="255" x2="545" y2="255" stroke="rgba(255,255,255,0.04)" />
+  <text x="180" y="246" font-family="'JetBrains Mono', monospace" font-size="8" fill="#64748b">#103</text>
+  <text x="220" y="246" font-family="system-ui, sans-serif" font-size="8.5" font-weight="600" fill="#f8fafc">Sneha Patel</text>
+  <text x="330" y="246" font-family="system-ui, sans-serif" font-size="8.5" fill="#94a3b8">Electronics</text>
+  <text x="420" y="246" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="700" fill="#fbbf24">8.8</text>
+  <rect x="480" y="236" width="46" height="14" rx="7" fill="rgba(245,158,11,0.15)" />
+  <text x="488" y="247" font-family="system-ui, sans-serif" font-size="7.5" font-weight="700" fill="#fbbf24">On Leave</text>
+
+  <!-- Table Row 4 -->
+  <text x="180" y="276" font-family="'JetBrains Mono', monospace" font-size="8" fill="#64748b">#104</text>
+  <text x="220" y="276" font-family="system-ui, sans-serif" font-size="8.5" font-weight="600" fill="#f8fafc">Karan Mehta</text>
+  <text x="330" y="276" font-family="system-ui, sans-serif" font-size="8.5" fill="#94a3b8">Comp Science</text>
+  <text x="420" y="276" font-family="'JetBrains Mono', monospace" font-size="8.5" font-weight="700" fill="#34d399">9.4</text>
+  <rect x="480" y="266" width="46" height="14" rx="7" fill="rgba(16,185,129,0.15)" />
+  <text x="491" y="277" font-family="system-ui, sans-serif" font-size="7.5" font-weight="700" fill="#10b981">Active</text>
+</svg>

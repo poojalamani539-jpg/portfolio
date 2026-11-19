@@ -1,0 +1,1560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pooja Lamani | Aspiring Software Developer Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Personal portfolio of Pooja Lamani - Aspiring Software Developer, Student, and Frontend Enthusiast. Showcasing projects, technical skills in HTML, CSS, JS, Python, C++, Java, and academic background.">
+  <meta name="keywords" content="Software Developer, Frontend Developer, Fresher Portfolio, Student Developer, HTML, CSS, JavaScript, Python, Java, C++, Projects">
+  <meta name="author" content="Pooja Lamani">
+  <meta name="theme-color" content="#080808">
+
+  <!-- Open Graph / Social Sharing Meta Tags -->
+  <meta property="og:title" content="Pooja Lamani | Aspiring Software Developer Portfolio">
+  <meta property="og:description" content="Personal portfolio showcasing modern web applications, skills, education, and development journey.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/images/project-portfolio.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Pooja Lamani | Aspiring Software Developer Portfolio">
+  <meta name="twitter:description" content="Personal portfolio showcasing modern web applications, skills, education, and development journey.">
+
+  <!-- Google Fonts Preconnect & Stylesheets -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Ambient Gradient Glow Orbs -->
+  <div class="ambient-glow glow-top-left" aria-hidden="true"></div>
+  <div class="ambient-glow glow-top-right" aria-hidden="true"></div>
+  <div class="ambient-glow glow-bottom-center" aria-hidden="true"></div>
+
+  <!-- Interactive Custom Cursor Spotlight (desktop only) -->
+  <div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
+
+  <!-- ==================== HEADER & NAVBAR ==================== -->
+  <header class="header" id="header">
+    <nav class="nav-container" aria-label="Main Navigation">
+      <!-- Brand Logo -->
+      <a href="#home" class="nav-logo" aria-label="Go to Home">
+        <span class="logo-bracket">&lt;</span>
+        <span class="logo-name">Pooja</span>
+        <span class="logo-accent">.dev</span>
+        <span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <ul class="nav-menu" id="navMenu" role="menubar">
+        <li class="nav-item" role="none">
+          <a href="#home" class="nav-link active" role="menuitem">Home</a>
+        </li>
+        <li class="nav-item" role="none">
+          <a href="#about" class="nav-link" role="menuitem">About</a>
+        </li>
+        <li class="nav-item" role="none">
+          <a href="#skills" class="nav-link" role="menuitem">Skills</a>
+        </li>
+        <li class="nav-item" role="none">
+          <a href="#projects" class="nav-link" role="menuitem">Projects</a>
+        </li>
+        <li class="nav-item" role="none">
+          <a href="#education" class="nav-link" role="menuitem">Education</a>
+        </li>
+        <li class="nav-item" role="none">
+          <a href="#certifications" class="nav-link" role="menuitem">Certifications</a>
+        </li>
+        <li class="nav-item" role="none">
+          <a href="#contact" class="nav-link" role="menuitem">Contact</a>
+        </li>
+      </ul>
+
+      <!-- Navigation Actions -->
+      <div class="nav-actions">
+        <a href="assets/resume/resume-sample.pdf" download="Pooja_Lamani_Resume.pdf" class="btn btn-outline-nav" id="navResumeBtn">
+          <span>Resume</span>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+        </a>
+
+        <!-- Hamburger Button for Mobile -->
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero-section section" id="home">
+      <div class="container hero-container">
+        
+        <!-- Hero Left Column: Intro & Calls to Action -->
+        <div class="hero-content reveal-fade-up">
+          <!-- Availability Badge -->
+          <div class="badge-status">
+            <span class="status-pulse"></span>
+            <span class="badge-text">Open for Internships &amp; Fresher Roles</span>
+          </div>
+
+          <!-- Greeting -->
+          <div class="hero-greeting">
+            <span class="greeting-wave" aria-hidden="true">👋</span>
+            <span class="greeting-text">Hello, I'm</span>
+            <span class="hero-name editable-name" title="Click to edit if needed">Pooja Lamani</span>
+          </div>
+
+          <!-- Main Heading -->
+          <h1 class="hero-title">
+            Aspiring <span class="gradient-text glow-text">Software Developer</span>
+          </h1>
+
+          <!-- Dynamic Typing Text Animation -->
+          <div class="hero-typing-box" aria-label="Dynamic roles">
+            <span class="typing-prefix">I am a </span>
+            <span class="typing-text" id="typingText"></span>
+            <span class="typing-cursor" aria-hidden="true">|</span>
+          </div>
+
+          <!-- Short Professional Introduction -->
+          <p class="hero-description">
+            Passionate Computer Science student dedicated to creating elegant, high-performance web applications and solving complex algorithmic challenges. Eager to contribute fresh perspectives, learn cutting-edge technologies, and build impactful software solutions.
+          </p>
+
+          <!-- Hero Action Buttons -->
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Work</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <a href="assets/resume/resume-sample.pdf" download="Pooja_Lamani_Resume.pdf" class="btn btn-secondary" id="heroResumeBtn">
+              <span>Download Resume</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+
+          <!-- Social Media Links -->
+          <div class="hero-socials">
+            <span class="social-label">Connect:</span>
+            <div class="social-links-row">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile" title="GitHub Profile (Sample link)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                  <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                </svg>
+                <span class="social-tooltip">GitHub</span>
+              </a>
+
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile" title="LinkedIn Profile (Sample link)">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <span class="social-tooltip">LinkedIn</span>
+              </a>
+
+              <a href="mailto:pooja.developer@example.com" class="social-icon-btn" aria-label="Send Email" title="Email Address">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <span class="social-tooltip">Email</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Stats Counter -->
+          <div class="hero-stats">
+            <div class="stat-card">
+              <span class="stat-number">3+</span>
+              <span class="stat-desc">Featured Projects</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+              <span class="stat-number">9+</span>
+              <span class="stat-desc">Technical Skills</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-card">
+              <span class="stat-number">100%</span>
+              <span class="stat-desc">Growth Mindset</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Visual Profile Card & Glowing Aura -->
+        <div class="hero-visual reveal-fade-up delay-200">
+          <div class="profile-card-wrapper">
+            <!-- Rotating Electric Gradient Ring -->
+            <div class="gradient-ring" aria-hidden="true"></div>
+
+            <!-- Glass Card Container -->
+            <div class="glass-card profile-card" id="profileCard">
+              <div class="card-glow-reflection"></div>
+              
+              <!-- Avatar Figure -->
+              <figure class="profile-image-container">
+                <img src="assets/images/avatar-placeholder.svg" alt="Pooja Lamani - Aspiring Software Developer" class="profile-avatar" id="profileAvatarImg">
+                <div class="avatar-ring"></div>
+              </figure>
+
+              <!-- Profile Details -->
+              <div class="profile-card-info">
+                <h2 class="profile-name">Pooja Lamani</h2>
+                <p class="profile-role">Computer Science Undergraduate</p>
+                <p class="profile-location">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="location-icon">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                  Karnataka, India
+                </p>
+              </div>
+
+              <!-- Floating Interactive Badges -->
+              <div class="floating-badge badge-top-right">
+                <span class="badge-icon">⚡</span>
+                <span class="badge-text">Clean Code &amp; Logic</span>
+              </div>
+
+              <div class="floating-badge badge-bottom-left">
+                <span class="badge-icon">🚀</span>
+                <span class="badge-text">Continuous Learner</span>
+              </div>
+
+              <!-- Terminal Sneak Peek inside Profile Card -->
+              <div class="mini-terminal">
+                <div class="terminal-dots">
+                  <span class="dot red"></span>
+                  <span class="dot yellow"></span>
+                  <span class="dot green"></span>
+                </div>
+                <div class="terminal-line">
+                  <span class="t-prompt">$</span> status --developer
+                </div>
+                <div class="terminal-line t-response">
+                  &gt; Ready to code, innovate &amp; grow.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Scroll Down Indicator -->
+      <a href="#about" class="scroll-down-indicator" aria-label="Scroll down to About section">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll Down</span>
+      </a>
+    </section>
+
+    <!-- ==================== ABOUT ME SECTION ==================== -->
+    <section class="about-section section" id="about">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-fade-up">
+          <div class="section-tag">
+            <span class="tag-icon">👤</span>
+            <span>Get to know me</span>
+          </div>
+          <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+          <p class="section-subtitle">
+            A passionate technologist focused on transforming ideas into clean, functional, and user-centric digital experiences.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          
+          <!-- Story & Background Card -->
+          <div class="glass-card about-story-card reveal-fade-up delay-100">
+            <div class="card-glow-reflection"></div>
+            <div class="card-header-styled">
+              <div class="styled-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+              </div>
+              <h3 class="card-heading">My Journey &amp; Passion</h3>
+            </div>
+
+            <div class="about-story-content">
+              <p>
+                Hello! I am a dedicated <strong>Computer Science student</strong> with a keen interest in programming, software engineering, and modern web design. My journey began with an innate curiosity about how digital interfaces work under the hood, which quickly evolved into building interactive applications and solving algorithmic problems.
+              </p>
+              <p>
+                I enjoy bridging the gap between design and technical implementation—striving for pixel-perfect user interfaces backed by structured, maintainable code. Whether tackling data structures or styling responsive layouts with CSS, I thrive on continuous challenges.
+              </p>
+              <p>
+                My immediate goal is to launch my professional career in a forward-thinking engineering team where I can apply my foundational skills in <strong>HTML5, CSS3, JavaScript, Python, C++, and Java</strong>, while learning industry-grade system design and collaborative development workflows.
+              </p>
+            </div>
+
+            <!-- Career Goals Checklist -->
+            <div class="career-goals-box">
+              <h4 class="goals-title">🎯 Primary Career Objectives</h4>
+              <ul class="goals-list">
+                <li>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Build scalable, accessible, and high-performance web applications.</span>
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Deepen algorithmic expertise and software architecture patterns.</span>
+                </li>
+                <li>
+                  <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Collaborate in agile team environments with version control and clean workflows.</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Personal Information & Quick Facts Card -->
+          <div class="glass-card about-info-card reveal-fade-up delay-200">
+            <div class="card-glow-reflection"></div>
+            <div class="card-header-styled">
+              <div class="styled-icon-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+              </div>
+              <h3 class="card-heading">Personal Details</h3>
+              <span class="editable-hint" title="You can edit this data directly in index.html">Editable</span>
+            </div>
+
+            <div class="personal-info-list">
+              <div class="info-item">
+                <span class="info-label">Name</span>
+                <span class="info-value editable-field" id="infoName">Pooja Lamani</span>
+              </div>
+
+              <div class="info-item">
+                <span class="info-label">Role</span>
+                <span class="info-value editable-field" id="infoRole">Student / Aspiring Developer</span>
+              </div>
+
+              <div class="info-item">
+                <span class="info-label">Degree</span>
+                <span class="info-value editable-field" id="infoDegree">B.E. Computer Science &amp; Engg.</span>
+              </div>
+
+              <div class="info-item">
+                <span class="info-label">Institution</span>
+                <span class="info-value editable-field" id="infoInstitution">Alva's Institute of Engg. &amp; Tech</span>
+              </div>
+
+              <div class="info-item">
+                <span class="info-label">Location</span>
+                <span class="info-value editable-field" id="infoLocation">Karnataka, India</span>
+              </div>
+
+              <div class="info-item">
+                <span class="info-label">Languages</span>
+                <span class="info-value editable-field" id="infoLanguages">English, Hindi, Kannada</span>
+              </div>
+
+              <div class="info-item">
+                <span class="info-label">Interests</span>
+                <span class="info-value editable-field" id="infoInterests">Web Development, UI/UX, Problem Solving</span>
+              </div>
+
+              <div class="info-item">
+                <span class="info-label">Status</span>
+                <span class="info-value status-badge-inline">
+                  <span class="status-dot"></span> Available Immediately
+                </span>
+              </div>
+            </div>
+
+            <!-- Download Mini CTA inside About -->
+            <div class="about-action-box">
+              <a href="assets/resume/resume-sample.pdf" download="Pooja_Lamani_Resume.pdf" class="btn btn-outline-full">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span>Get Full Resume (PDF)</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section class="skills-section section" id="skills">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-fade-up">
+          <div class="section-tag">
+            <span class="tag-icon">⚡</span>
+            <span>Core Competencies</span>
+          </div>
+          <h2 class="section-title">Technical &amp; Soft <span class="gradient-text">Skills</span></h2>
+          <p class="section-subtitle">
+            Curated list of programming languages, web technologies, developer tools, and interpersonal strengths I actively practice.
+          </p>
+        </div>
+
+        <!-- Skills Filter Tabs -->
+        <div class="skills-filter-container reveal-fade-up delay-100">
+          <div class="filter-pills" role="tablist" aria-label="Skills Category Filter">
+            <button class="filter-pill active" data-filter="all" role="tab" aria-selected="true">All Skills</button>
+            <button class="filter-pill" data-filter="languages" role="tab" aria-selected="false">Languages</button>
+            <button class="filter-pill" data-filter="web" role="tab" aria-selected="false">Web Technologies</button>
+            <button class="filter-pill" data-filter="tools" role="tab" aria-selected="false">Tools &amp; Git</button>
+            <button class="filter-pill" data-filter="soft" role="tab" aria-selected="false">Soft Skills</button>
+          </div>
+        </div>
+
+        <!-- Skills Grid Container -->
+        <div class="skills-grid" id="skillsGrid">
+
+          <!-- 1. HTML5 -->
+          <div class="skill-card glass-card reveal-fade-up" data-category="web">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper html-glow">
+                <img src="assets/icons/html.svg" alt="HTML5 Icon" class="skill-icon-img">
+              </div>
+              <span class="skill-badge badge-web">Web</span>
+            </div>
+            <h3 class="skill-title">HTML5</h3>
+            <p class="skill-description">Semantic markup, responsive structuring, web accessibility (a11y), and SEO best practices.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Proficiency</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 90%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. CSS3 -->
+          <div class="skill-card glass-card reveal-fade-up delay-100" data-category="web">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper css-glow">
+                <img src="assets/icons/css.svg" alt="CSS3 Icon" class="skill-icon-img">
+              </div>
+              <span class="skill-badge badge-web">Web</span>
+            </div>
+            <h3 class="skill-title">CSS3</h3>
+            <p class="skill-description">Flexbox, CSS Grid layouts, glassmorphism styling, custom keyframe animations, and media queries.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Proficiency</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 88%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. JavaScript -->
+          <div class="skill-card glass-card reveal-fade-up delay-200" data-category="web">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper js-glow">
+                <img src="assets/icons/javascript.svg" alt="JavaScript Icon" class="skill-icon-img">
+              </div>
+              <span class="skill-badge badge-web">Web &amp; Scripting</span>
+            </div>
+            <h3 class="skill-title">JavaScript (ES6+)</h3>
+            <p class="skill-description">DOM manipulation, event listeners, async/await, fetch API, closures, and object-oriented patterns.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Proficiency</span>
+                <span class="skill-percent">82%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 82%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Python -->
+          <div class="skill-card glass-card reveal-fade-up" data-category="languages">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper python-glow">
+                <img src="assets/icons/python.svg" alt="Python Icon" class="skill-icon-img">
+              </div>
+              <span class="skill-badge badge-lang">Language</span>
+            </div>
+            <h3 class="skill-title">Python</h3>
+            <p class="skill-description">Core syntax, data manipulation, algorithm implementation, file operations, and scripting logic.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Proficiency</span>
+                <span class="skill-percent">80%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 80%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 5. C -->
+          <div class="skill-card glass-card reveal-fade-up delay-100" data-category="languages">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper c-glow">
+                <img src="assets/icons/c.svg" alt="C Language Icon" class="skill-icon-img">
+              </div>
+              <span class="skill-badge badge-lang">Language</span>
+            </div>
+            <h3 class="skill-title">C Language</h3>
+            <p class="skill-description">Pointers, memory management, data structures fundamentals, structures, and low-level programming.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Proficiency</span>
+                <span class="skill-percent">78%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 78%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 6. C++ -->
+          <div class="skill-card glass-card reveal-fade-up delay-200" data-category="languages">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper cpp-glow">
+                <img src="assets/icons/cpp.svg" alt="C++ Icon" class="skill-icon-img">
+              </div>
+              <span class="skill-badge badge-lang">Language</span>
+            </div>
+            <h3 class="skill-title">C++</h3>
+            <p class="skill-description">Object-Oriented Programming (OOP), STL templates, vector/map collections, and competitive programming.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Proficiency</span>
+                <span class="skill-percent">75%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 75%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 7. Java -->
+          <div class="skill-card glass-card reveal-fade-up" data-category="languages">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper java-glow">
+                <img src="assets/icons/java.svg" alt="Java Icon" class="skill-icon-img">
+              </div>
+              <span class="skill-badge badge-lang">Language</span>
+            </div>
+            <h3 class="skill-title">Java</h3>
+            <p class="skill-description">Class hierarchies, encapsulation, inheritance, polymorphism, exception handling, and collections framework.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Proficiency</span>
+                <span class="skill-percent">74%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 74%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 8. Git -->
+          <div class="skill-card glass-card reveal-fade-up delay-100" data-category="tools">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper git-glow">
+                <img src="assets/icons/git.svg" alt="Git Icon" class="skill-icon-img">
+              </div>
+              <span class="skill-badge badge-tool">Version Control</span>
+            </div>
+            <h3 class="skill-title">Git</h3>
+            <p class="skill-description">Branching strategies, staging, commit conventions, merge conflict resolution, and local repositories.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Proficiency</span>
+                <span class="skill-percent">82%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 82%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 9. GitHub -->
+          <div class="skill-card glass-card reveal-fade-up delay-200" data-category="tools">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper github-glow">
+                <img src="assets/icons/github.svg" alt="GitHub Icon" class="skill-icon-img">
+              </div>
+              <span class="skill-badge badge-tool">Collaboration</span>
+            </div>
+            <h3 class="skill-title">GitHub</h3>
+            <p class="skill-description">Remote repositories, Pull Requests (PRs), code reviews, project issues, GitHub Pages deployment, and Markdown.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Proficiency</span>
+                <span class="skill-percent">85%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 85%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 10. Communication -->
+          <div class="skill-card glass-card reveal-fade-up" data-category="soft">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper soft-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="soft-svg">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <span class="skill-badge badge-soft">Professional</span>
+            </div>
+            <h3 class="skill-title">Communication</h3>
+            <p class="skill-description">Articulating technical concepts clearly, writing comprehensive documentation, and active listening in discussions.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Strength</span>
+                <span class="skill-percent">88%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 88%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 11. Teamwork -->
+          <div class="skill-card glass-card reveal-fade-up delay-100" data-category="soft">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper soft-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="soft-svg">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <span class="skill-badge badge-soft">Professional</span>
+            </div>
+            <h3 class="skill-title">Teamwork</h3>
+            <p class="skill-description">Collaborating in group projects, welcoming constructive feedback, peer programming, and shared goal alignment.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Strength</span>
+                <span class="skill-percent">92%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 92%;"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 12. Problem-Solving -->
+          <div class="skill-card glass-card reveal-fade-up delay-200" data-category="soft">
+            <div class="card-glow-reflection"></div>
+            <div class="skill-card-top">
+              <div class="skill-icon-wrapper soft-glow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="soft-svg">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              </div>
+              <span class="skill-badge badge-soft">Professional</span>
+            </div>
+            <h3 class="skill-title">Problem-Solving</h3>
+            <p class="skill-description">Analytical thinking, breaking down complex engineering requirements into modular steps, and systematic debugging.</p>
+            <div class="skill-progress-wrap">
+              <div class="skill-progress-meta">
+                <span class="skill-level-text">Strength</span>
+                <span class="skill-percent">90%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="--progress-width: 90%;"></div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="projects-section section" id="projects">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-fade-up">
+          <div class="section-tag">
+            <span class="tag-icon">💻</span>
+            <span>Featured Portfolio Work</span>
+          </div>
+          <h2 class="section-title">My Recent <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            A selection of sample project architectures demonstrating frontend fundamentals, API integration, and clean responsive design.
+          </p>
+        </div>
+
+        <!-- Sample Project Notice Banner -->
+        <div class="sample-notice-banner reveal-fade-up">
+          <div class="notice-icon">💡</div>
+          <div class="notice-content">
+            <span class="notice-title">Sample Project Prototypes:</span>
+            <span class="notice-text">The cards below showcase my core project ideas and UI implementations. GitHub &amp; Live Demo triggers launch interactive preview walkthroughs until personal Git repositories are connected.</span>
+          </div>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid">
+
+          <!-- Project 1: Personal Portfolio Website -->
+          <article class="project-card glass-card reveal-fade-up">
+            <div class="card-glow-reflection"></div>
+            
+            <!-- Project Thumbnail Container -->
+            <div class="project-thumb-wrapper">
+              <img src="assets/images/project-portfolio.svg" alt="Personal Portfolio Website Thumbnail" class="project-thumb-img">
+              <div class="thumb-overlay">
+                <button class="btn-thumb-preview" data-project="portfolio" aria-label="Quick View of Personal Portfolio project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  <span>Quick View</span>
+                </button>
+              </div>
+              <span class="project-number-badge">01</span>
+            </div>
+
+            <!-- Project Content -->
+            <div class="project-card-body">
+              <div class="project-meta-top">
+                <span class="project-category">Frontend &amp; UI/UX</span>
+                <span class="project-status">Featured</span>
+              </div>
+
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              
+              <p class="project-description">
+                A responsive, award-inspired personal portfolio showcasing developer skills, academic timeline, and interactive project cards with glassmorphism, glowing accents, and smooth scroll animations.
+              </p>
+
+              <!-- Features / Highlights -->
+              <ul class="project-highlights">
+                <li>Zero external frameworks (100% Vanilla JS &amp; modern CSS)</li>
+                <li>Dynamic typing engine &amp; interactive mouse glow spotlight</li>
+                <li>Accessible semantic markup with 100/100 Lighthouse focus</li>
+              </ul>
+
+              <!-- Tech Stack Tags -->
+              <div class="tech-tags-list">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Glassmorphism</span>
+              </div>
+
+              <!-- Action Links -->
+              <div class="project-actions">
+                <a href="#home" class="btn btn-project-primary demo-action-btn" data-project="portfolio">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="action-icon">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                  <span>Live Demo</span>
+                </a>
+
+                <button type="button" class="btn btn-project-secondary github-sample-btn" data-repo="personal-portfolio">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="action-icon">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Student Management System -->
+          <article class="project-card glass-card reveal-fade-up delay-100">
+            <div class="card-glow-reflection"></div>
+            
+            <!-- Project Thumbnail Container -->
+            <div class="project-thumb-wrapper">
+              <img src="assets/images/project-student.svg" alt="Student Management System Thumbnail" class="project-thumb-img">
+              <div class="thumb-overlay">
+                <button class="btn-thumb-preview" data-project="student" aria-label="Quick View of Student Management System project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  <span>Quick View</span>
+                </button>
+              </div>
+              <span class="project-number-badge">02</span>
+            </div>
+
+            <!-- Project Content -->
+            <div class="project-card-body">
+              <div class="project-meta-top">
+                <span class="project-category">Web Application</span>
+                <span class="project-status">Interactive App</span>
+              </div>
+
+              <h3 class="project-title">Student Management System</h3>
+              
+              <p class="project-description">
+                A clean web application for managing student records, attendance logs, and academic performance with real-time client-side search, filtering, and local storage data persistence.
+              </p>
+
+              <!-- Features / Highlights -->
+              <ul class="project-highlights">
+                <li>CRUD operations for enrolling, editing, and archiving students</li>
+                <li>Attendance percentage calculator with status badge indicators</li>
+                <li>Dynamic search by student roll number, branch, or GPA</li>
+              </ul>
+
+              <!-- Tech Stack Tags -->
+              <div class="tech-tags-list">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">LocalStorage</span>
+              </div>
+
+              <!-- Action Links -->
+              <div class="project-actions">
+                <button type="button" class="btn btn-project-primary demo-modal-btn" data-project="student">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="action-icon">
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                  </svg>
+                  <span>Live Demo</span>
+                </button>
+
+                <button type="button" class="btn btn-project-secondary github-sample-btn" data-repo="student-management-system">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="action-icon">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Weather Forecast Application -->
+          <article class="project-card glass-card reveal-fade-up delay-200">
+            <div class="card-glow-reflection"></div>
+            
+            <!-- Project Thumbnail Container -->
+            <div class="project-thumb-wrapper">
+              <img src="assets/images/project-weather.svg" alt="Weather Forecast Application Thumbnail" class="project-thumb-img">
+              <div class="thumb-overlay">
+                <button class="btn-thumb-preview" data-project="weather" aria-label="Quick View of Weather Forecast Application project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    <line x1="11" y1="8" x2="11" y2="14"></line>
+                    <line x1="8" y1="11" x2="14" y2="11"></line>
+                  </svg>
+                  <span>Quick View</span>
+                </button>
+              </div>
+              <span class="project-number-badge">03</span>
+            </div>
+
+            <!-- Project Content -->
+            <div class="project-card-body">
+              <div class="project-meta-top">
+                <span class="project-category">API &amp; Real-Time Data</span>
+                <span class="project-status">Async App</span>
+              </div>
+
+              <h3 class="project-title">Weather Forecast Application</h3>
+              
+              <p class="project-description">
+                A sleek weather application displaying real-time temperature, humidity levels, atmospheric wind speed, and multi-day forecast insights fetched seamlessly from open weather APIs.
+              </p>
+
+              <!-- Features / Highlights -->
+              <ul class="project-highlights">
+                <li>Asynchronous API data fetching with robust error handling</li>
+                <li>Dynamic UI theme adjustments based on day/night weather conditions</li>
+                <li>Detailed metrics: humidity, wind speed, UV index, and 5-day outlook</li>
+              </ul>
+
+              <!-- Tech Stack Tags -->
+              <div class="tech-tags-list">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Weather API</span>
+                <span class="tech-tag">Fetch API</span>
+              </div>
+
+              <!-- Action Links -->
+              <div class="project-actions">
+                <button type="button" class="btn btn-project-primary demo-modal-btn" data-project="weather">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="action-icon">
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                  </svg>
+                  <span>Live Demo</span>
+                </button>
+
+                <button type="button" class="btn btn-project-secondary github-sample-btn" data-repo="weather-forecast-app">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="action-icon">
+                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                    <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== EDUCATION SECTION ==================== -->
+    <section class="education-section section" id="education">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-fade-up">
+          <div class="section-tag">
+            <span class="tag-icon">🎓</span>
+            <span>Academic Milestones</span>
+          </div>
+          <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+          <p class="section-subtitle">
+            An overview of my academic background, foundation coursework, and educational achievements. All details are easily editable.
+          </p>
+        </div>
+
+        <!-- Timeline Container -->
+        <div class="timeline-container">
+          
+          <!-- Timeline Track Line -->
+          <div class="timeline-track" aria-hidden="true"></div>
+
+          <!-- Timeline Item 1: Undergraduate Degree -->
+          <div class="timeline-item reveal-fade-up">
+            <div class="timeline-node">
+              <div class="node-inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+              </div>
+            </div>
+
+            <div class="timeline-card glass-card">
+              <div class="card-glow-reflection"></div>
+              
+              <div class="timeline-meta">
+                <span class="timeline-date">2022 – 2026 (Expected)</span>
+                <span class="timeline-badge badge-current">Current</span>
+              </div>
+
+              <h3 class="timeline-degree">Bachelor of Engineering (B.E.) in Computer Science</h3>
+              <h4 class="timeline-institution">Alva's Institute of Engineering &amp; Technology (AIET)</h4>
+              <p class="timeline-location">Affiliated to VTU, Karnataka, India</p>
+
+              <p class="timeline-description">
+                Building a robust foundation in core computer science disciplines including Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks, and Full Stack Web Technologies.
+              </p>
+
+              <!-- Academic Highlights / Coursework -->
+              <div class="timeline-achievements">
+                <span class="achieve-title">Key Coursework &amp; Highlights:</span>
+                <div class="achieve-tags">
+                  <span class="achieve-tag">Data Structures &amp; Algorithms</span>
+                  <span class="achieve-tag">OOP with C++ &amp; Java</span>
+                  <span class="achieve-tag">DBMS (SQL)</span>
+                  <span class="achieve-tag">Web Technologies</span>
+                  <span class="achieve-tag">Software Engineering</span>
+                </div>
+              </div>
+
+              <div class="timeline-score">
+                <span class="score-label">Academic Standing:</span>
+                <span class="score-value">First Class Distinction (Cumulative CGPA: ~8.5+)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2: Pre-University / Senior Secondary -->
+          <div class="timeline-item reveal-fade-up delay-100">
+            <div class="timeline-node">
+              <div class="node-inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                </svg>
+              </div>
+            </div>
+
+            <div class="timeline-card glass-card">
+              <div class="card-glow-reflection"></div>
+              
+              <div class="timeline-meta">
+                <span class="timeline-date">2020 – 2022</span>
+                <span class="timeline-badge">Completed</span>
+              </div>
+
+              <h3 class="timeline-degree">Pre-University Course (PCMB / Science)</h3>
+              <h4 class="timeline-institution">Pre-University Composite College</h4>
+              <p class="timeline-location">Department of Pre-University Education, Karnataka</p>
+
+              <p class="timeline-description">
+                Rigorous focus on advanced Mathematics, Physics, Chemistry, and analytical problem solving which laid the quantitative foundation for engineering studies.
+              </p>
+
+              <div class="timeline-score">
+                <span class="score-label">Academic Achievement:</span>
+                <span class="score-value">Graduated with Distinction (Excellence in Mathematics &amp; Physics)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3: Secondary School (10th Standard) -->
+          <div class="timeline-item reveal-fade-up delay-200">
+            <div class="timeline-node">
+              <div class="node-inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="7"></circle>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                </svg>
+              </div>
+            </div>
+
+            <div class="timeline-card glass-card">
+              <div class="card-glow-reflection"></div>
+              
+              <div class="timeline-meta">
+                <span class="timeline-date">Completed 2020</span>
+                <span class="timeline-badge">Completed</span>
+              </div>
+
+              <h3 class="timeline-degree">Secondary School Leaving Certificate (SSLC - 10th Grade)</h3>
+              <h4 class="timeline-institution">High School Board Education</h4>
+              <p class="timeline-location">Karnataka Secondary Education Examination Board (KSEEB)</p>
+
+              <p class="timeline-description">
+                Strong general education curriculum emphasizing science, mathematics, literature, and extracurricular leadership in school science exhibitions.
+              </p>
+
+              <div class="timeline-score">
+                <span class="score-label">Result:</span>
+                <span class="score-value">Distinction / Top Academic Bracket</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== CERTIFICATIONS SECTION ==================== -->
+    <section class="certifications-section section" id="certifications">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-fade-up">
+          <div class="section-tag">
+            <span class="tag-icon">🏆</span>
+            <span>Credentials &amp; Learning</span>
+          </div>
+          <h2 class="section-title">Certifications &amp; <span class="gradient-text">Achievements</span></h2>
+          <p class="section-subtitle">
+            Continuous skill development through certified technical courses, coding bootcamps, and academic workshops.
+          </p>
+        </div>
+
+        <!-- Certifications Grid -->
+        <div class="certifications-grid">
+
+          <!-- Cert 1: Responsive Web Design -->
+          <div class="cert-card glass-card reveal-fade-up">
+            <div class="card-glow-reflection"></div>
+            <div class="cert-card-top">
+              <div class="cert-icon-box cert-purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <span class="cert-year">2024</span>
+            </div>
+
+            <h3 class="cert-title">Responsive Web Design &amp; Modern CSS</h3>
+            <p class="cert-issuer">Online Learning Platform / freeCodeCamp</p>
+            <p class="cert-summary">
+              Comprehensive certification covering HTML5 semantic standards, CSS Flexbox &amp; CSS Grid architectures, media queries, accessibility (WCAG), and responsive visual design.
+            </p>
+
+            <div class="cert-footer">
+              <span class="cert-badge">Verified Credential</span>
+              <span class="cert-tech">HTML5 • CSS3</span>
+            </div>
+          </div>
+
+          <!-- Cert 2: Python Programming & Logic -->
+          <div class="cert-card glass-card reveal-fade-up delay-100">
+            <div class="card-glow-reflection"></div>
+            <div class="cert-card-top">
+              <div class="cert-icon-box cert-blue">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path>
+                </svg>
+              </div>
+              <span class="cert-year">2023</span>
+            </div>
+
+            <h3 class="cert-title">Python for Problem Solving</h3>
+            <p class="cert-issuer">HackerRank / Coursera</p>
+            <p class="cert-summary">
+              Demonstrated core competencies in Python syntax, lists, dictionaries, string manipulations, modular coding, algorithm design, and algorithmic challenge resolution.
+            </p>
+
+            <div class="cert-footer">
+              <span class="cert-badge">Verified Credential</span>
+              <span class="cert-tech">Python 3</span>
+            </div>
+          </div>
+
+          <!-- Cert 3: Git & Version Control Workshop -->
+          <div class="cert-card glass-card reveal-fade-up delay-200">
+            <div class="card-glow-reflection"></div>
+            <div class="cert-card-top">
+              <div class="cert-icon-box cert-cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="18" cy="18" r="3"></circle>
+                  <circle cx="6" cy="6" r="3"></circle>
+                  <path d="M13 6h3a2 2 0 0 1 2 2v7"></path>
+                  <line x1="6" y1="9" x2="6" y2="21"></line>
+                </svg>
+              </div>
+              <span class="cert-year">2023</span>
+            </div>
+
+            <h3 class="cert-title">Version Control with Git &amp; GitHub</h3>
+            <p class="cert-issuer">Developer Community Workshop</p>
+            <p class="cert-summary">
+              Hands-on training covering collaborative Git workflows, branch rebasing, pull requests, issue tracking, and automated deployment via GitHub Pages.
+            </p>
+
+            <div class="cert-footer">
+              <span class="cert-badge">Hands-on Workshop</span>
+              <span class="cert-tech">Git • GitHub</span>
+            </div>
+          </div>
+
+          <!-- Cert 4: Academic Coding Competition / Achievement -->
+          <div class="cert-card glass-card reveal-fade-up delay-300">
+            <div class="card-glow-reflection"></div>
+            <div class="cert-card-top">
+              <div class="cert-icon-box cert-purple">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="8" r="6"></circle>
+                  <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+                </svg>
+              </div>
+              <span class="cert-year">2024</span>
+            </div>
+
+            <h3 class="cert-title">Department Hackathon / Coding Participant</h3>
+            <p class="cert-issuer">College Technical Fest / IEEE Student Branch</p>
+            <p class="cert-summary">
+              Participated in a 24-hour collaborative software hackathon, developing rapid web prototypes and pitching software solutions to faculty and industry evaluators.
+            </p>
+
+            <div class="cert-footer">
+              <span class="cert-badge">Academic Honor</span>
+              <span class="cert-tech">Teamwork • C++</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="contact-section section" id="contact">
+      <div class="container">
+        
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-fade-up">
+          <div class="section-tag">
+            <span class="tag-icon">📬</span>
+            <span>Get in Touch</span>
+          </div>
+          <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">
+            Have a role, project idea, question, or just want to chat about tech? Feel free to reach out. I would love to hear from you!
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          
+          <!-- Contact Details Column (Left) -->
+          <div class="contact-info-col reveal-fade-up">
+            <div class="glass-card contact-details-card">
+              <div class="card-glow-reflection"></div>
+
+              <h3 class="contact-card-title">Contact Information</h3>
+              <p class="contact-card-sub">
+                I am actively seeking <strong>entry-level software engineering positions</strong>, <strong>frontend developer internships</strong>, and exciting technical collaborations.
+              </p>
+
+              <div class="contact-info-items">
+                
+                <!-- Email Item -->
+                <div class="contact-item">
+                  <div class="contact-item-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </div>
+                  <div class="contact-item-text">
+                    <span class="c-label">Email Me</span>
+                    <a href="mailto:pooja.developer@example.com" class="c-value link-styled" id="contactEmailLink">pooja.developer@example.com</a>
+                  </div>
+                  <button type="button" class="btn-copy-email" id="copyEmailBtn" aria-label="Copy Email Address" title="Copy email address">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="copy-icon">
+                      <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                      <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                  </button>
+                </div>
+
+                <!-- Location Item -->
+                <div class="contact-item">
+                  <div class="contact-item-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                      <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                  </div>
+                  <div class="contact-item-text">
+                    <span class="c-label">Location</span>
+                    <span class="c-value">Karnataka, India (Open to Remote / Relocation)</span>
+                  </div>
+                </div>
+
+                <!-- Availability Item -->
+                <div class="contact-item">
+                  <div class="contact-item-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <circle cx="12" cy="12" r="10"></circle>
+                      <polyline points="12 6 12 12 16 14"></polyline>
+                    </svg>
+                  </div>
+                  <div class="contact-item-text">
+                    <span class="c-label">Availability</span>
+                    <span class="c-value">Full-time Roles / Internships (Immediate)</span>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Social Links inside Contact Card -->
+              <div class="contact-socials-block">
+                <span class="socials-block-title">Follow &amp; Connect Online</span>
+                <div class="social-pills-row">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="GitHub Profile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                      <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+
+                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill" aria-label="LinkedIn Profile">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    <span>LinkedIn</span>
+                  </a>
+
+                  <a href="mailto:pooja.developer@example.com" class="social-pill" aria-label="Direct Email">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                    <span>Email</span>
+                  </a>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Contact Form Column (Right) -->
+          <div class="contact-form-col reveal-fade-up delay-100">
+            <div class="glass-card contact-form-card">
+              <div class="card-glow-reflection"></div>
+
+              <!-- Configuration Notice -->
+              <div class="service-config-notice" role="note">
+                <div class="config-notice-header">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="notice-svg">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                  </svg>
+                  <span class="notice-tagline">Form Delivery Notice</span>
+                </div>
+                <p class="config-notice-text">
+                  This form features complete client-side JavaScript validation. Live email forwarding requires an active endpoint (e.g. <em>Formspree</em> or <em>EmailJS</em>) configured in <code>script.js</code>. Submissions currently simulate a real transaction.
+                </p>
+              </div>
+
+              <!-- Contact Form -->
+              <form class="contact-form" id="contactForm" novalidate>
+                
+                <div class="form-row">
+                  <!-- Name Input -->
+                  <div class="form-group" id="groupName">
+                    <label for="contactName" class="form-label">
+                      Your Name <span class="required-star">*</span>
+                    </label>
+                    <div class="input-wrapper">
+                      <input type="text" id="contactName" name="name" class="form-input" placeholder="e.g. Alex Sharma" autocomplete="name" required>
+                      <span class="input-feedback-icon" aria-hidden="true"></span>
+                    </div>
+                    <span class="error-msg" id="nameError" role="alert">Please enter your name (minimum 2 characters).</span>
+                  </div>
+
+                  <!-- Email Input -->
+                  <div class="form-group" id="groupEmail">
+                    <label for="contactEmail" class="form-label">
+                      Your Email <span class="required-star">*</span>
+                    </label>
+                    <div class="input-wrapper">
+                      <input type="email" id="contactEmail" name="email" class="form-input" placeholder="e.g. alex@company.com" autocomplete="email" required>
+                      <span class="input-feedback-icon" aria-hidden="true"></span>
+                    </div>
+                    <span class="error-msg" id="emailError" role="alert">Please provide a valid email address.</span>
+                  </div>
+                </div>
+
+                <!-- Subject Input -->
+                <div class="form-group" id="groupSubject">
+                  <label for="contactSubject" class="form-label">
+                    Subject <span class="required-star">*</span>
+                  </label>
+                  <div class="input-wrapper">
+                    <input type="text" id="contactSubject" name="subject" class="form-input" placeholder="e.g. Internship Opportunity / Project Inquiry" required>
+                    <span class="input-feedback-icon" aria-hidden="true"></span>
+                  </div>
+                  <span class="error-msg" id="subjectError" role="alert">Please enter a subject (minimum 3 characters).</span>
+                </div>
+
+                <!-- Message Input -->
+                <div class="form-group" id="groupMessage">
+                  <label for="contactMessage" class="form-label">
+                    Message <span class="required-star">*</span>
+                  </label>
+                  <div class="input-wrapper">
+                    <textarea id="contactMessage" name="message" class="form-textarea" rows="5" placeholder="Hi Pooja, I came across your portfolio and would like to discuss..." required></textarea>
+                    <span class="input-feedback-icon" aria-hidden="true"></span>
+                  </div>
+                  <div class="textarea-bottom-meta">
+                    <span class="error-msg" id="messageError" role="alert">Please enter a message (minimum 10 characters).</span>
+                    <span class="char-count" id="charCount">0 / 1000</span>
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+                  <span class="btn-text">Send Message</span>
+                  <svg class="btn-icon send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="22" y1="2" x2="11" y2="13"></line>
+                    <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                  </svg>
+                  <span class="spinner" aria-hidden="true"></span>
+                </button>
+
+                <!-- Form Success / Status Banner -->
+                <div class="form-status-banner" id="formStatusBanner" role="status" aria-live="polite"></div>
+
+              </form>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      
+      <div class="footer-top">
+        <!-- Footer Brand -->
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">
+            <span class="logo-bracket">&lt;</span>
+            <span class="logo-name">Pooja</span>
+            <span class="logo-accent">.dev</span>
+            <span class="logo-bracket">/&gt;</span>
+          </a>
+          <p class="footer-tagline">
+            Building intuitive digital experiences with passion, curiosity, and clean code.
+          </p>
+        </div>
+
+        <!-- Quick Navigation Links -->
+        <div class="footer-nav">
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Footer Socials -->
+        <div class="footer-social-section">
+          <h4 class="footer-heading">Connect With Me</h4>
+          <div class="footer-social-icons">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                <path d="M9 18c-4.51 2-5-2-7-2"></path>
+              </svg>
+            </a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+            </a>
+            <a href="mailto:pooja.developer@example.com" class="social-icon-btn" aria-label="Email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+          <p class="footer-email-text">pooja.developer@example.com</p>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Copyright -->
+      <div class="footer-bottom">
+        <p class="copyright-text">
+          &copy; <span id="currentYear">2026</span> Pooja Lamani. Crafted with HTML5, CSS3 &amp; Vanilla JavaScript. All rights reserved.
+        </p>
+        <div class="footer-meta-pill">
+          <span class="meta-dot"></span> Built with Pure Vanilla Code
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==================== BACK TO TOP BUTTON ==================== -->
+  <button class="back-to-top-btn" id="backToTopBtn" aria-label="Scroll back to top" title="Back to top">
+    <svg class="progress-ring" viewBox="0 0 48 48">
+      <circle class="progress-ring-bg" cx="24" cy="24" r="20"></circle>
+      <circle class="progress-ring-indicator" id="scrollProgressIndicator" cx="24" cy="24" r="20"></circle>
+    </svg>
+    <svg class="arrow-up-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- ==================== INTERACTIVE TOAST NOTIFICATION ==================== -->
+  <div class="toast-notification" id="toastNotification" role="alert" aria-live="assertive">
+    <div class="toast-icon" id="toastIcon">ℹ️</div>
+    <div class="toast-content">
+      <h4 class="toast-title" id="toastTitle">Notification</h4>
+      <p class="toast-message" id="toastMessage">Message content goes here.</p>
+    </div>
+    <button class="toast-close" id="toastCloseBtn" aria-label="Close notification">&times;</button>
+  </div>
+
+  <!-- ==================== SAMPLE PROJECT MODAL ==================== -->
+  <div class="modal-backdrop" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-container glass-card">
+      <button class="modal-close-btn" id="modalCloseBtn" aria-label="Close modal">&times;</button>
+      <div class="modal-header">
+        <span class="modal-badge" id="modalBadge">Sample Project Walkthrough</span>
+        <h3 class="modal-title" id="modalTitle">Project Title</h3>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Injected via script.js -->
+      </div>
+      <div class="modal-footer" id="modalFooter">
+        <button class="btn btn-secondary modal-action-btn" id="modalSecondaryBtn">Close Preview</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vanilla JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
